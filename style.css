@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1a1b26;
+}
+.loginbox {
+  border: 2px solid #7aa2f7;
+  border-radius: 20px;
+  width: 30vw;
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #24283b;
+  box-shadow: 0 4px 12px rgba(122, 162, 247, 0.15);
+  color: #c0caf5;
+}
+.login-or-signup button {
+  background-color: #7aa2f7;
+  color: #1a1b26;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 70px;
+  margin: 10px;
+  transition: background-color 0.3s ease;
+}
+.login-or-signup button:hover {
+  background-color: #9fb5ff;
+}
+.sign-up-inputs form {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input {
+  text-align: center;
+  padding: 10px 150px;
+  border: 2px solid #565f89;
+  border-radius: 15px;
+  background-color: #1a1b26;
+  color: #c0caf5;
+}
+input:focus {
+  border-color: #7aa2f7;
+  outline: none;
+}
+.sign-up-inputs button {
+  margin-top: 10px;
+  text-align: center;
+  background-color: #7aa2f7;
+  color: #1a1b26;
+  padding: 10px 200px;
+  border: none;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+.sign-up-inputs button:hover {
+  background-color: #9fb5ff;
+}
